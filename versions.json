@@ -3688,8 +3688,9 @@
     },
     "010006501A8D8000": {
         "0": "8B425099B311B947",
+        "196608": "723270DA5967FC48",
         "dlc": [],
-        "latest": 720896,
+        "latest": 196608,
         "title": "NBA 2K24 Kobe Bryant Edition"
     },
     "0100066004D68000": {
@@ -5412,7 +5413,7 @@
         "65536": "135FA3083B5D2C4F",
         "dlc": [],
         "latest": 65536,
-        "title": "Escape From a Deserted Island\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Escape From a Deserted Island \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "010008301A8C0000": {
         "131072": "B479184C0792C61C",
@@ -7193,7 +7194,8 @@
     "01000A701DF4C000": {
         "196608": "E1E983ECAD6A6B6B",
         "dlc": [],
-        "latest": 196608
+        "latest": 196608,
+        "title": "Combat Kart"
     },
     "01000A701FBB2000": {
         "131072": "FDF5951590EB0B0C",
@@ -10594,6 +10596,7 @@
         "title": "EQI"
     },
     "01000FA016EA4000": {
+        "131072": "C9CB54EC712331E5",
         "65536": "717D50D72585D94C",
         "dlc": [],
         "latest": 131072
@@ -10948,7 +10951,7 @@
         "dlc": [
             {
                 "id": "010010400D46B001",
-                "name": "SNACK WORLD: THE DUNGEON CRAWL \u2014 GOLD\nSpecial Bonus"
+                "name": "SNACK WORLD: THE DUNGEON CRAWL \u2014 GOLD Special Bonus"
             }
         ],
         "latest": 0,
@@ -18884,7 +18887,7 @@
         "0": "0409A7BBB5E88F40",
         "dlc": [],
         "latest": 0,
-        "title": "STARSHIP AVENGER\nOperation: Take Back Earth"
+        "title": "STARSHIP AVENGER Operation: Take Back Earth"
     },
     "01001BB00C2EC000": {
         "0": "23D31C059BFC8121",
@@ -19457,9 +19460,10 @@
     },
     "01001CB0106F8000": {
         "0": "BCA542956F6A7BF8",
+        "131072": "81BC0DB24C850DA9",
         "65536": "81BC0DB24C850DA9",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "01001CB01AB78000": {
         "0": "480824B1474BAE60",
@@ -19954,9 +19958,10 @@
         "0": "54547B267255664F",
         "131072": "4621B2F9AAE9E24C",
         "327680": "86770D5E7667567C",
+        "458752": "58D6B15160349315",
         "65536": "DB7A165862E57341",
         "dlc": [],
-        "latest": 327680
+        "latest": 458752
     },
     "01001D301B83A000": {
         "131072": "09E8FD40D473B5D0",
@@ -21571,7 +21576,7 @@
             }
         ],
         "latest": 65536,
-        "title": "Alphadia I & II"
+        "title": "Alphadia I & II - Nintendo Switch 2 Edition"
     },
     "01001F5021514000": {
         "65536": "4239E72F0C1B443E",
@@ -24041,7 +24046,7 @@
         "589824": "A91A871F86DE1A93",
         "dlc": [],
         "latest": 589824,
-        "title": "Rune Factory: Guardians of Azuma"
+        "title": "Rune Factory: Guardians of Azuma \u2013 Nintendo Switch\u2122 2 Edition"
     },
     "010022B00ACE6000": {
         "0": "8512CE4F95DFD443",
@@ -26135,9 +26140,10 @@
     "010025E01076A000": {
         "0": "24D9F23821660F40",
         "131072": "346040D381200F4C",
+        "196608": "D302E9BE139A3B4F",
         "65536": "8D75AF781B9E5E47",
         "dlc": [],
-        "latest": 131072
+        "latest": 196608
     },
     "010025E0131A6000": {
         "0": "000AE7F8C4A6908C",
@@ -26399,7 +26405,7 @@
         "65536": "B6404BE30AC8E61D",
         "dlc": [],
         "latest": 458752,
-        "title": "Party Party Time 3"
+        "title": "Party Party Time 3 Nintendo Switch 2 Edition"
     },
     "0100262009626000": {
         "0": "E927B1731AAB2542",
@@ -27358,6 +27364,7 @@
     },
     "01002730174BE000": {
         "131072": "88934ACEF47052D4",
+        "196608": "ADA28EADB0A778C5",
         "65536": "D6749F3A25827471",
         "dlc": [],
         "latest": 196608
@@ -27898,6 +27905,7 @@
     },
     "0100283012C92000": {
         "0": "B1105100CB769B4E",
+        "65536": "FFB09F6146B86A4A",
         "dlc": [],
         "latest": 65536
     },
@@ -32362,7 +32370,7 @@
         "65536": "8C0D6633B623EC0C",
         "dlc": [],
         "latest": 327680,
-        "title": "Caves of Qud"
+        "title": "Caves of Qud Nintendo Switch\u00a02 Edition"
     },
     "01002C80086E6000": {
         "0": "F8FA65DA5444C94F",
@@ -32401,7 +32409,7 @@
         "65536": "8E962A5CE8B5C3FA",
         "dlc": [],
         "latest": 131072,
-        "title": "Twofold"
+        "title": "Twofold \u2013 Nintendo Switch 2 Edition"
     },
     "01002C8023580000": {
         "65536": "8189A8051D21816D",
@@ -33930,7 +33938,7 @@
             }
         ],
         "latest": 1900544,
-        "title": "Cult of the Lamb"
+        "title": "Cult of the Lamb \u2013 Nintendo Switch 2 Edition"
     },
     "01002E70283EC000": {
         "65536": "4B7D5E35994BF9D7",
@@ -33997,9 +34005,10 @@
     },
     "01002E901042E000": {
         "0": "6F40B304136DC74E",
+        "131072": "C64B5EA205C6C34E",
         "65536": "AE7ACF76FA111644",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "01002E9014308000": {
         "0": "0DB8985F7D156448",
@@ -37345,6 +37354,7 @@
         "262144": "728D735E7425379C",
         "327680": "D0BFBFBF87BC6D5F",
         "393216": "C1B4F5509AA444CA",
+        "786432": "C1F483CC4638ABD8",
         "dlc": [
             {
                 "id": "010033500E0DD001",
@@ -37359,7 +37369,7 @@
                 "name": "Curious Expedition 2 - Robots of Lux"
             }
         ],
-        "latest": 393216,
+        "latest": 786432,
         "title": "Curious Expedition 2"
     },
     "010033500E444000": {
@@ -37651,6 +37661,7 @@
         "title": "As Far As The Eye"
     },
     "010033A017762000": {
+        "65536": "A4999726D5C10B58",
         "dlc": [],
         "latest": 65536
     },
@@ -38799,7 +38810,7 @@
             }
         ],
         "latest": 1179648,
-        "title": "A Little to the Left"
+        "title": "A Little to the Left Nintendo Switch\u2122 2 Edition"
     },
     "010035401B0D8000": {
         "131072": "E3DAE0208F7B1996",
@@ -40261,7 +40272,7 @@
         "65536": "54162AA1F1F9870F",
         "dlc": [],
         "latest": 65536,
-        "title": "Hitman: Absolution"
+        "title": "Hitman: Absolution - Nintendo Switch 2 Edition"
     },
     "010037D00D568000": {
         "0": "2DEB1D34BA7F06CD",
@@ -45567,6 +45578,7 @@
     },
     "01003F5018110000": {
         "131072": "74AB251291B57E3E",
+        "458752": "9D149A4ACD382934",
         "65536": "9D8997091F9185E4",
         "dlc": [],
         "latest": 458752
@@ -47754,6 +47766,7 @@
         "title": "Attack on Beetle"
     },
     "010042701A9D0000": {
+        "65536": "9022119A5C85CDBE",
         "dlc": [],
         "latest": 65536
     },
@@ -48320,6 +48333,7 @@
         "title": "City Limits"
     },
     "010043101D070000": {
+        "65536": "34520CCD215D9E25",
         "dlc": [],
         "latest": 65536
     },
@@ -48606,8 +48620,9 @@
         "327680": "9FE54CC62141934B",
         "393216": "5D203792DF3B534B",
         "65536": "C0759286A71F5246",
+        "655360": "336F358E7FC6374E",
         "dlc": [],
-        "latest": 393216,
+        "latest": 655360,
         "title": "Souldiers"
     },
     "0100439017C2C000": {
@@ -48647,7 +48662,8 @@
         "589824": "A7BA294A80215886",
         "655360": "CE15FF9A5A7DAAB5",
         "dlc": [],
-        "latest": 655360
+        "latest": 655360,
+        "title": "Daisenryaku SSB 2"
     },
     "010043B00AAC0000": {
         "0": "484911FD901D3C02",
@@ -49589,6 +49605,7 @@
     },
     "0100450011362000": {
         "0": "4B0E004A7327CC4B",
+        "65536": "7C8F2BC795316446",
         "dlc": [],
         "latest": 65536
     },
@@ -50278,6 +50295,7 @@
     },
     "010045C013DB4000": {
         "0": "D93430FD8C96B041",
+        "65536": "D93430FD8C96B041",
         "dlc": [],
         "latest": 65536
     },
@@ -50661,6 +50679,7 @@
         "131072": "32684C30474E3D18",
         "262144": "837D8A770D3D1946",
         "393216": "BD6C115BAABDC479",
+        "655360": "997BA560B7E52199",
         "dlc": [],
         "latest": 655360
     },
@@ -52529,7 +52548,8 @@
         "131072": "9704D2C8D7B62D24",
         "65536": "9299ADE7662506D2",
         "dlc": [],
-        "latest": 131072
+        "latest": 131072,
+        "title": "Next of Kin: Epiphany"
     },
     "010049301226E000": {
         "0": "4D8ABDC6F6C12841",
@@ -53089,7 +53109,7 @@
         "0": "0B3F2D4DE49CC242",
         "dlc": [],
         "latest": 0,
-        "title": "Escape from Mirrorland\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Escape from Mirrorland \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "010049F019906000": {
         "0": "B0641B61636207E5",
@@ -53241,7 +53261,7 @@
         "65536": "F4DB37C05228CE4A",
         "dlc": [],
         "latest": 458752,
-        "title": "Burger Bistro Story"
+        "title": "Burger Bistro Story \u2013 Nintendo Switch 2 Edition"
     },
     "01004A301AAFA000": {
         "0": "BF0842F6054DFB1A",
@@ -54086,7 +54106,7 @@
         "65536": "6EA168AD95849AB4",
         "dlc": [],
         "latest": 196608,
-        "title": "hololive Treasure Mountain MegaPack"
+        "title": "hololive Treasure Mountain MegaPack \u2013 Nintendo Switch 2 Edition"
     },
     "01004B800AF5A000": {
         "0": "B98E9D18B061B2F0",
@@ -69625,6 +69645,7 @@
         "latest": 65536
     },
     "01005FB01ABE6000": {
+        "262144": "09C52DBF16D6E5F6",
         "dlc": [],
         "latest": 327680
     },
@@ -72133,7 +72154,7 @@
         "262144": "CCE53AD937702726",
         "dlc": [],
         "latest": 262144,
-        "title": "FOUNTAINS"
+        "title": "FOUNTAINS - Nintendo Switch\u2122 2 Edition"
     },
     "0100634008266000": {
         "0": "7900C5A0E6987541",
@@ -75675,8 +75696,9 @@
         "0": "1335BD1E3C22E8FC",
         "131072": "5B15A3BCF4FC8166",
         "196608": "F0B83BA59E51C012",
+        "262144": "A9AFEE3F27F6F53B",
         "dlc": [],
-        "latest": 196608
+        "latest": 262144
     },
     "010068301606C000": {
         "0": "C1C4ADE6D842504A",
@@ -78533,6 +78555,7 @@
     },
     "01006B700EA6A000": {
         "0": "191148A32C020547",
+        "65536": "7F4E49A2F5B2AE4A",
         "dlc": [],
         "latest": 65536
     },
@@ -81165,7 +81188,7 @@
         "327680": "454079636BB95D5A",
         "dlc": [],
         "latest": 327680,
-        "title": "Botany Manor"
+        "title": "Botany Manor \u2013 Nintendo Switch 2 Edition"
     },
     "01006E5018158000": {
         "0": "0883FAD69334EAFE",
@@ -82398,9 +82421,10 @@
     },
     "010070000ED9E000": {
         "0": "2CBCB1F2311A2646",
+        "131072": "FD740DAADE945F46",
         "65536": "BC6A90B089929246",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "0100700013364000": {
         "0": "3F8411BADCE7584F",
@@ -86218,7 +86242,7 @@
             }
         ],
         "latest": 720896,
-        "title": "Xenoblade Chronicles\u2122 3"
+        "title": "Xenoblade Chronicles\u2122 3 \u2013 Nintendo Switch\u2122 2 Edition"
     },
     "010074F014628000": {
         "0": "00D45C2AEFCA3334",
@@ -88825,6 +88849,7 @@
         "131072": "9CFDCA58FD752266",
         "196608": "F5B7B4175E432E46",
         "262144": "68792D09C3CF40EA",
+        "327680": "7BA282E94D34C620",
         "65536": "8FB0C2D2A6730D26",
         "dlc": [
             {
@@ -88852,7 +88877,7 @@
                 "name": "Kao the Kangaroo: Bend the Roo'les"
             }
         ],
-        "latest": 262144,
+        "latest": 327680,
         "title": "Kao the Kangaroo"
     },
     "010078C01A3C0000": {
@@ -95699,6 +95724,7 @@
     },
     "010081D00E6BA000": {
         "0": "63D473331137303A",
+        "65536": "63D473331137303A",
         "dlc": [],
         "latest": 65536
     },
@@ -97122,7 +97148,8 @@
     "0100839022642000": {
         "65536": "C51DE3934A1C42F8",
         "dlc": [],
-        "latest": 65536
+        "latest": 65536,
+        "title": "Harvest Moon\u00ae: Echoes of Teradea - Nintendo Switch\u2122 2 Edition"
     },
     "010083A00B2DA000": {
         "131072": "9785B48925AC634D",
@@ -98142,7 +98169,8 @@
     "0100854029C72000": {
         "65536": "00402CFB7CD5053D",
         "dlc": [],
-        "latest": 65536
+        "latest": 65536,
+        "title": "The Last Cat in the Universe"
     },
     "010085500130A000": {
         "0": "9965DA8B232C4D4B",
@@ -99149,7 +99177,7 @@
         "65536": "BB97F3E92C378B41",
         "dlc": [],
         "latest": 131072,
-        "title": "Station Manager"
+        "title": "Station Manager \u2013 Nintendo Switch 2 Edition"
     },
     "0100870012912000": {
         "0": "983E28B1198AE349",
@@ -100233,6 +100261,7 @@
     "010088801B324000": {
         "0": "74D149EF24A140FD",
         "131072": "26AD351BEE046495",
+        "262144": "9B743181AB8A26F9",
         "65536": "A0E97BF4475FE385",
         "dlc": [
             {
@@ -100252,7 +100281,7 @@
                 "name": "YOUNG GUN GRAVE"
             }
         ],
-        "latest": 131072,
+        "latest": 262144,
         "title": "Gungrave G.O.R.E Ultimate Enhanced Edition"
     },
     "010088801BDBC000": {
@@ -105389,6 +105418,7 @@
     },
     "01008ED00E6C0000": {
         "0": "0B9AEE689D8C335A",
+        "65536": "0B9AEE689D8C335A",
         "dlc": [],
         "latest": 65536
     },
@@ -105796,13 +105826,15 @@
         "524288": "B4CAFC49EF25A6D5",
         "589824": "16E9D76755ED0948",
         "65536": "F7F74F8045642CBE",
+        "720896": "709BFD6611529864",
+        "786432": "709BFD6611529864",
         "dlc": [
             {
                 "id": "01008F6008C5F001",
                 "name": "New Uniform Set"
             }
         ],
-        "latest": 589824,
+        "latest": 786432,
         "title": "Pok\u00e9mon\u2122 Violet + AOC bundle (for GP distribution)"
     },
     "01008F600CA1A000": {
@@ -107215,9 +107247,11 @@
     "0100913015928000": {
         "0": "EB428E487FF26E43",
         "131072": "DD0CFC0845317CCC",
+        "196608": "C4E8C696D49D5BA6",
+        "262144": "C4E8C696D49D5BA6",
         "65536": "EB428E487FF26E43",
         "dlc": [],
-        "latest": 131072,
+        "latest": 262144,
         "title": "Autobahn Police Simulator 2 - Nintendo Switch\u2122 Edition"
     },
     "0100913019170000": {
@@ -108581,6 +108615,7 @@
     },
     "010092F011F5C000": {
         "0": "BE3BB877C5FDE24D",
+        "65536": "BE3BB877C5FDE24D",
         "dlc": [],
         "latest": 65536
     },
@@ -110279,6 +110314,7 @@
         "131072": "9CFDCA58FD752266",
         "196608": "F5B7B4175E432E46",
         "262144": "68792D09C3CF40EA",
+        "327680": "F9C83728910E28A4",
         "65536": "8FB0C2D2A6730D26",
         "dlc": [
             {
@@ -110306,7 +110342,7 @@
                 "name": "Unknown DLC"
             }
         ],
-        "latest": 262144
+        "latest": 327680
     },
     "01009560237B2000": {
         "131072": "ABC28A33E9626CDF",
@@ -113897,7 +113933,7 @@
         "983040": "7A41B5B87F641C49",
         "dlc": [],
         "latest": 1245184,
-        "title": "Astral Ascent"
+        "title": "Astral Ascent \u2013 Nintendo Switch 2 Edition"
     },
     "01009A401C1B0000": {
         "262144": "81C41E120D3620C3",
@@ -113984,6 +114020,7 @@
     },
     "01009A500E3DA000": {
         "0": "77562C842C083C42",
+        "65536": "4F3EEF2A5C3D9849",
         "dlc": [],
         "latest": 65536
     },
@@ -117568,6 +117605,7 @@
         "327680": "FC5357F5C5409BD8",
         "458752": "D0157731E6AF7584",
         "65536": "30853CD0BEEC55D1",
+        "655360": "819B9E05C618FDE3",
         "dlc": [],
         "latest": 720896
     },
@@ -119046,6 +119084,7 @@
     },
     "0100A15010048000": {
         "0": "05C65DA922978F41",
+        "65536": "05C65DA922978F41",
         "dlc": [],
         "latest": 65536
     },
@@ -119419,9 +119458,10 @@
         "0": "EF2A3D26453BAFC7",
         "131072": "0D1081D19D4BA7FE",
         "196608": "917DFA074D477A9A",
+        "262144": "A4A04043C6AEA702",
         "65536": "02DB4D86F16B3F0A",
         "dlc": [],
-        "latest": 196608
+        "latest": 262144
     },
     "0100A21021442000": {
         "131072": "9228B4B8A01070F4",
@@ -120641,13 +120681,14 @@
         "524288": "5E6184BF537537E9",
         "589824": "C0D85FF5B8C86436",
         "65536": "B26A631109A29124",
+        "655360": "C01884F294C053C4",
         "dlc": [
             {
                 "id": "0100A3D008C5D001",
                 "name": "New Uniform Set"
             }
         ],
-        "latest": 589824,
+        "latest": 655360,
         "title": "Pok\u00e9mon\u2122 Scarlet + AOC bundle (for GP distribution)"
     },
     "0100A3D015232000": {
@@ -121287,7 +121328,7 @@
         "327680": "0765020BC08FA0FE",
         "dlc": [],
         "latest": 327680,
-        "title": "Minami Lane"
+        "title": "Minami Lane - Nintendo Switch\u2122 2 Edition"
     },
     "0100A4C011F2C000": {
         "0": "278AFA16B913B94A",
@@ -122878,7 +122919,7 @@
         "983040": "55DCCE87699CF94C",
         "dlc": [],
         "latest": 1114112,
-        "title": "Baldo\nThe guardian owls"
+        "title": "Baldo The guardian owls"
     },
     "0100A7500DF64000": {
         "0": "404C24B13D16DA49",
@@ -123612,7 +123653,7 @@
         "65536": "F85355B8F8207B27",
         "dlc": [],
         "latest": 589824,
-        "title": "Absolum"
+        "title": "Absolum - Nintendo Switch\u2122 2 Edition"
     },
     "0100A8400471A000": {
         "0": "933BE577C524071F",
@@ -124587,7 +124628,7 @@
         "131072": "0A2B93CDFA37CBD0",
         "dlc": [],
         "latest": 131072,
-        "title": "Herdling"
+        "title": "Herdling - Nintendo Switch\u2122 2 Edition"
     },
     "0100A9D00B31A000": {
         "0": "AFC91613633A6041",
@@ -124980,7 +125021,7 @@
         "0": "1F1CE1B38DDC874E",
         "dlc": [],
         "latest": 0,
-        "title": "Prepare the First RPG Village\n\uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
+        "title": "Prepare the First RPG Village \uff5eThe Adventures of Nyanzou&Kumakichi: Escape Game Series\uff5e"
     },
     "0100AA301A99E000": {
         "0": "BF7D2669C6BE5228",
@@ -125113,6 +125154,8 @@
         "524288": "E469FDC9589BDDEB",
         "589824": "62840E15DB39E4FE",
         "65536": "7084BDA5918C68C4",
+        "851968": "F73C6504D378C38B",
+        "917504": "A7F32A28D882D046",
         "dlc": [
             {
                 "id": "0100AA60136D3001",
@@ -125383,7 +125426,7 @@
                 "name": "HOT WHEELS\u2122 - Fun Pack"
             }
         ],
-        "latest": 589824,
+        "latest": 917504,
         "title": "HOT WHEELS UNLEASHED\u2122"
     },
     "0100AA601AA5E000": {
@@ -126749,8 +126792,9 @@
         "65536": "7E8BA5483C4F5B45",
         "655360": "6F629BD2836C554F",
         "720896": "B583AA4A5DA59F46",
+        "786432": "BBE7CBE1AC01DC48",
         "dlc": [],
-        "latest": 720896,
+        "latest": 786432,
         "title": "NBA 2K23"
     },
     "0100ACB004006000": {
@@ -127325,7 +127369,7 @@
         "983040": "68E3A0EA176A79F4",
         "dlc": [],
         "latest": 983040,
-        "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2"
+        "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 Nintendo Switch\u2122 2 Edition"
     },
     "0100AD900E830000": {
         "65536": "9724B3DF185325B7",
@@ -128330,9 +128374,10 @@
     },
     "0100AEE012104000": {
         "0": "5A14F184FC8BE349",
+        "131072": "D88D19EA447BE54F",
         "65536": "903492CB1BB12D42",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "0100AEE01FBD4000": {
         "131072": "98B582D8ECA2ED81",
@@ -128545,7 +128590,7 @@
         "65536": "39C4C91184700143",
         "dlc": [],
         "latest": 458752,
-        "title": "Game Dev Story"
+        "title": "Game Dev Story \u2013 Nintendo Switch 2 Edition"
     },
     "0100AF700F124000": {
         "0": "9B0C8A4CB41F598D",
@@ -131846,7 +131891,7 @@
         "65536": "6DAC27B8AEF5FF9B",
         "dlc": [],
         "latest": 327680,
-        "title": "Urban Myth Dissolution Center"
+        "title": "Urban Myth Dissolution Center \u2013 Nintendo Switch 2 Edition"
     },
     "0100B25009B96000": {
         "0": "322C9C282A654EF6",
@@ -133390,6 +133435,7 @@
     },
     "0100B4B00F9F6000": {
         "0": "755E9865AD4EB9CA",
+        "65536": "9A278E69DACF6F38",
         "dlc": [],
         "latest": 65536
     },
@@ -133775,6 +133821,7 @@
     },
     "0100B56010A34000": {
         "0": "32649F8F8A9DE548",
+        "65536": "65A89735BDFA7940",
         "dlc": [],
         "latest": 65536
     },
@@ -134461,7 +134508,7 @@
         "dlc": [
             {
                 "id": "0100B6400CA57001",
-                "name": "Arsenal \"Prototype Arsenal\"\nSuit for Outer: \"Prototype Suit\" (Male & Female)"
+                "name": "Arsenal \"Prototype Arsenal\" Suit for Outer: \"Prototype Suit\" (Male & Female)"
             },
             {
                 "id": "0100B6400CA57006",
@@ -137902,6 +137949,7 @@
         "title": "15in1 Solitaire"
     },
     "0100BB301CA5E000": {
+        "131072": "BFDF1DEA9777B9CE",
         "dlc": [],
         "latest": 131072
     },
@@ -142005,6 +142053,7 @@
     },
     "0100BEC013A22000": {
         "0": "2AB58FF7F896F01D",
+        "65536": "A68ED948C8EC0953",
         "dlc": [],
         "latest": 65536
     },
@@ -142112,7 +142161,7 @@
             }
         ],
         "latest": 1179648,
-        "title": "Just Dance\u00a9"
+        "title": "Just Dance Free Experience - Nintendo Switch\u2122 2 Edition"
     },
     "0100BEE01948E000": {
         "0": "19385A2A07CE4C5C",
@@ -144008,7 +144057,7 @@
         "65536": "14826CC4D6340A69",
         "dlc": [],
         "latest": 65536,
-        "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?\n~Fullland of Water and Light~"
+        "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? ~Fullland of Water and Light~"
     },
     "0100C1D025AC4000": {
         "131072": "F9866A49A1D6B84C",
@@ -145183,7 +145232,7 @@
         "983040": "4ADBE7919BBF562B",
         "dlc": [],
         "latest": 1572864,
-        "title": "Sid Meier's Civilization\u00ae VII"
+        "title": "Sid Meier's Civilization\u00ae VII \u2013 Nintendo Switch\u2122 2 Edition"
     },
     "0100C360174C6000": {
         "0": "781A99CFA133E2AA",
@@ -147555,7 +147604,7 @@
         "327680": "A8FCC442D053C28A",
         "dlc": [],
         "latest": 327680,
-        "title": "Lake"
+        "title": "Lake \u2013 Nintendo Switch 2 Edition"
     },
     "0100C6B028F38000": {
         "65536": "A3FDDCB875390A25",
@@ -147969,9 +148018,10 @@
     "0100C7601CD08000": {
         "0": "1FB3F1BD2932CFC1",
         "131072": "E57156DFDBE5C150",
+        "196608": "816AF341280F5B74",
         "65536": "0D4B79BDB8F8F712",
         "dlc": [],
-        "latest": 131072
+        "latest": 196608
     },
     "0100C7601CD2E000": {
         "131072": "89556B403471BBFA",
@@ -154096,9 +154146,10 @@
         "0": "F39CD5D35BAD0FBD",
         "131072": "74AB251291B57E3E",
         "196608": "83967CBBAA10B34A",
+        "393216": "6A8373EFB7B2BD5D",
         "65536": "9D8997091F9185E4",
         "dlc": [],
-        "latest": 196608,
+        "latest": 393216,
         "title": "MotoGP\u212222"
     },
     "0100CF301B848000": {
@@ -157714,6 +157765,7 @@
     },
     "0100D3C011CA2000": {
         "0": "1D709F61E966264B",
+        "65536": "C0F1CD36BE0DFB49",
         "dlc": [],
         "latest": 65536
     },
@@ -158449,9 +158501,10 @@
     },
     "0100D4E005B3E000": {
         "0": "7B6C81B7FECAFA65",
+        "131072": "D11B5ACA7698B9FB",
         "65536": "84CBACD95B1A7F60",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "0100D4E01865E000": {
         "65536": "9A9F7157A402B6FC",
@@ -158556,9 +158609,10 @@
     },
     "0100D51013CAE000": {
         "0": "21DB46381DCA0F4C",
+        "196608": "928989B011FEBA30",
         "65536": "3251254111C4F291",
         "dlc": [],
-        "latest": 65536
+        "latest": 196608
     },
     "0100D510169B2000": {
         "0": "1C38A5CCAB8F3141",
@@ -159313,6 +159367,7 @@
         "131072": "2B7696B0171A537D",
         "196608": "CAB523F648F27D7C",
         "262144": "ABEF75214F1F61A7",
+        "393216": "A576ADADEF1182D5",
         "65536": "882BA77584FDE159",
         "dlc": [],
         "latest": 720896
@@ -161455,7 +161510,7 @@
         "65536": "B3E2444F8F0A6C58",
         "dlc": [],
         "latest": 589824,
-        "title": "Sugardew Island"
+        "title": "Sugardew Island - Nintendo Switch\u2122 2 Edition"
     },
     "0100D9600BA8E000": {
         "0": "104AE60EC3BC4C41",
@@ -163128,9 +163183,10 @@
         "262144": "9C3E40AA28FC3B2A",
         "327680": "10A2A4CB6AA6B1F3",
         "393216": "5745297ED2DF1F00",
+        "458752": "B798221A207DE87A",
         "65536": "E5DF8956DC5681F7",
         "dlc": [],
-        "latest": 393216
+        "latest": 458752
     },
     "0100D9F013102000": {
         "0": "45E7B3D332786B45",
@@ -165720,7 +165776,7 @@
         "65536": "8FBE1091802CEC67",
         "dlc": [],
         "latest": 327680,
-        "title": "Mina the Hollower - Nintendo Switch 2 Edition"
+        "title": "Mina the Hollower - Nintendo Switch\u2122 2 Edition"
     },
     "0100DCD025378000": {
         "131072": "01CCEDA78EAC97CF",
@@ -165770,6 +165826,7 @@
     },
     "0100DCF012F5E000": {
         "0": "DB6936F69AB32F2E",
+        "65536": "F7F042AA4F732294",
         "dlc": [],
         "latest": 65536
     },
@@ -166919,9 +166976,10 @@
     },
     "0100DEE00F508000": {
         "0": "09CD99A6653A6CC5",
+        "131072": "D1A9F8E3D93A9941",
         "65536": "5B337CBF1E01B8FE",
         "dlc": [],
-        "latest": 65536
+        "latest": 131072
     },
     "0100DEE01FBBE000": {
         "131072": "E84CDCC1CA0B0035",
@@ -169625,9 +169683,10 @@
     },
     "0100E20012952000": {
         "131072": "F5E3731CD90AC541",
+        "196608": "635AE9DE3EF14149",
         "65536": "45DBA67CC142784A",
         "dlc": [],
-        "latest": 131072,
+        "latest": 196608,
         "title": "Card Shark"
     },
     "0100E20014028000": {
@@ -170314,9 +170373,10 @@
     },
     "0100E2D015DEA000": {
         "0": "6919A6798A8031F8",
+        "196608": "552B1A5196F3A9D9",
         "65536": "8548C2FDA808ABA1",
         "dlc": [],
-        "latest": 65536,
+        "latest": 196608,
         "title": "River City Girls Zero"
     },
     "0100E2D017D24000": {
@@ -171223,7 +171283,7 @@
         "65536": "43F3E3058792472F",
         "dlc": [],
         "latest": 327680,
-        "title": "Azure Striker Gunvolt Trilogy Enhanced"
+        "title": "Azure Striker Gunvolt Trilogy Enhanced Nintendo Switch\u2122 2 Edition"
     },
     "0100E41016E6C000": {
         "131072": "C5CB2C45410908B0",
@@ -172592,7 +172652,7 @@
         "655360": "FC04D5F903B31D4C",
         "dlc": [],
         "latest": 655360,
-        "title": "Darkest Dungeon II"
+        "title": "Darkest Dungeon II: Nintendo Switch 2 Edition"
     },
     "0100E5E01FAAE000": {
         "131072": "7AAE65C3D82A8699",
@@ -172889,7 +172949,7 @@
         "65536": "7BA6F09B7987B5A7",
         "dlc": [],
         "latest": 65536,
-        "title": "Spirit Valor"
+        "title": "Spirit Valor - Nintendo Switch 2 Edition"
     },
     "0100E65002BB8000": {
         "0": "F0D30A674A2813C7",
@@ -173104,7 +173164,7 @@
         "983040": "08FDE13CBEBAA330",
         "dlc": [],
         "latest": 983040,
-        "title": "Ravenswatch - Legendary Edition"
+        "title": "Ravenswatch - Nintendo Switch 2 Edition"
     },
     "0100E670214E0000": {
         "65536": "0AA538E4358473B5",
@@ -180321,7 +180381,8 @@
     "0100EF2025130000": {
         "65536": "25CCC568FF10EECA",
         "dlc": [],
-        "latest": 65536
+        "latest": 65536,
+        "title": "Relic Digger"
     },
     "0100EF3007250000": {
         "dlc": [],
@@ -181176,7 +181237,8 @@
     "0100F07026DA8000": {
         "65536": "A1BA532E6151E8A5",
         "dlc": [],
-        "latest": 65536
+        "latest": 65536,
+        "title": "SiN Reloaded: Nintendo Switch 2 Edition"
     },
     "0100F070298B2000": {
         "65536": "695E4AA519C96BCA",
@@ -182147,7 +182209,7 @@
         "458752": "2B7BACD27AE81B1D",
         "dlc": [],
         "latest": 458752,
-        "title": "Moomintroll: Winter's Warmth"
+        "title": "Moomintroll: Winter's Warmth \u2013 Nintendo Switch\u2122 2 Edition"
     },
     "0100F1C012E5A000": {
         "0": "CE958BE4169CA449",
@@ -189860,7 +189922,7 @@
         "655360": "1E41120D264E12C5",
         "dlc": [],
         "latest": 655360,
-        "title": "Rooftops & Alleys: The Parkour Game"
+        "title": "Rooftops & Alleys: The Parkour Game \u2013 Nintendo Switch\u2122 2 Edition"
     },
     "0100FC2025EC8000": {
         "65536": "BC725B9E88CDB43F",
@@ -190484,7 +190546,8 @@
     "0100FD501F95A000": {
         "65536": "D6821665DF7736A6",
         "dlc": [],
-        "latest": 65536
+        "latest": 65536,
+        "title": "Viractal: Will You Trust Your Party? Nintendo Switch 2 Edition"
     },
     "0100FD600DFDC000": {
         "0": "BF57B4D7BA5EF145",

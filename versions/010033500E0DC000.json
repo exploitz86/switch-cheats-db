@@ -5,6 +5,7 @@
     "262144": "728D735E7425379C",
     "327680": "D0BFBFBF87BC6D5F",
     "393216": "C1B4F5509AA444CA",
+    "786432": "C1F483CC4638ABD8",
     "dlc": [
         {
             "id": "010033500E0DD001",
@@ -19,6 +20,6 @@
             "name": "Curious Expedition 2 - Robots of Lux"
         }
     ],
-    "latest": 393216,
+    "latest": 786432,
     "title": "Curious Expedition 2"
 }
