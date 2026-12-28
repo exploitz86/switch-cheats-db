@@ -17,4 +17,4 @@ https://github.com/exploitz86/switch-cheats-db/releases/latest
 | Gameplay + graphics codes | contents_complete.zip       | titles_complete.zip       |
 
 ## Cheats count
-60358 cheats in 2525 titles/5653 updates
+60363 cheats in 2525 titles/5654 updates
